@@ -1,0 +1,7 @@
+pydicom
+numpy
+scipy
+scikit-image
+matplotlib
+reportlab
+imageio
